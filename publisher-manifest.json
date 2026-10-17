@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "1d23805f79981622a13228f6",
+  "owner": "bduacmety",
+  "repo": "page-2ea924a3a19dd3edf8f9261a",
+  "title": "云朵",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "2ea924a3a19dd3edf8f9261a",
+      "a": "云朵",
+      "b": "",
+      "entity": "云朵",
+      "brand": "云朵",
+      "separator": "",
+      "path": "index.html",
+      "hash": "c8310f324f6fdad0749b16a7511ce29520371900f0e4719726844c97ddf0f24e",
+      "content": {
+        "keyword1": "云朵",
+        "keyword2": "",
+        "primary_entity": "云朵",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "云朵把选档、装端、核对流量写成可勾选的清单。先数设备、估每月额度，再对照基础版、旗舰版或团队版的价格与年付说明。",
+          "AI_DESCRIPTION": "云朵把选档、装端、核对流量写成可勾选的清单。先数设备、估每月额度，再对照基础版、旗舰版或团队版的价格与年付说明。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n*{box-sizing:border-box;margin:0;padding:0}\nhtml{}\nbody{background:#F3EBE0;color:#2A1218;font-family:\"PingFang SC\",\"Hiragino Sans GB\",\"Microsoft YaHei\",\"Noto Sans SC\",sans-serif;line-height:1.65;font-size:16px}\na{color:#6B1C31;text-decoration:underline;text-underline-offset:3px}\na:hover{color:#3D101C}\nmain{max-width:1080px;margin:0 auto;padding:0 18px 72px}\n.hero{min-height:100vh;padding:36px 0 48px;display:flex;flex-direction:column;justify-content:center}\n.kicker{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:#6B1C31;margin-bottom:12px}\nh1{font-size:clamp(42px,9vw,86px);line-height:1.05;font-weight:700;letter-spacing:.08em;color:#6B1C31;margin-bottom:16px}\n.lead{max-width:36em;font-size:17px;margin-bottom:28px}\n.jumps{display:flex;flex-wrap:wrap;gap:10px 18px;margin-bottom:40px;font-size:14px}\n.jumps a{border:1px dashed #6B1C31;padding:6px 12px;text-decoration:none;background:#FFF8EE}\n.jumps a:hover{background:#6B1C31;color:#F3EBE0}\n.rail{border-left:3px solid #6B1C31;margin-left:12px;padding-left:28px}\n.step{position:relative;padding:0 0 28px}\n.step:last-child{padding-bottom:0}\n.dot{position:absolute;left:-37px;top:4px;width:14px;height:14px;background:#6B1C31;border:3px solid #F3EBE0;border-radius:50%}\n.num{display:block;font-size:12px;letter-spacing:.2em;color:#8C4A58;margin-bottom:4px}\n.step h2{font-size:20px;margin-bottom:6px;color:#3D101C}\n.step p{max-width:40em;font-size:15px}\n.block{margin:56px 0}\n.block h2{font-size:26px;color:#6B1C31;margin-bottom:8px}\n.hint{font-size:14px;color:#5A3A42;margin-bottom:22px;max-width:42em}\n.stairs{display:flex;flex-direction:column;gap:22px}\n.ticket{border:2px dashed #6B1C31;background:#FFF8EE;padding:0;position:relative}\n.ticket-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:16px 18px 12px;border-bottom:2px dashed #C4A4AB}\n.sn{font-size:11px;letter-spacing:.18em;color:#8C4A58}\n.mark{font-size:11px;letter-spacing:.16em;border:1px solid #6B1C31;padding:2px 8px;color:#6B1C31}\n.mark.on{background:#6B1C31;color:#F3EBE0;border-color:#6B1C31}\n.ticket h3{font-size:22px;margin-top:6px}\n.price{text-align:right}\n.price b{display:block;font-size:28px;color:#6B1C31;font-weight:700}\n.price span{font-size:13px;color:#5A3A42}\n.ticket-body{padding:16px 18px 18px}\n.ticket-body p{font-size:14px;margin-bottom:10px}\n.ticket-body ul{list-style:none;font-size:15px}\n.ticket-body li{padding:5px 0 5px 1.4em;position:relative}\n.ticket-body li:before{content:\"□\";position:absolute;left:0;color:#6B1C31}\n.s1{margin-left:0;max-width:520px}\n.s2{margin-left:9%;max-width:560px}\n.s3{margin-left:18%;max-width:600px}\n.check{border:2px dashed #6B1C31;background:#FFF8EE;padding:20px 22px;margin-bottom:16px}\n.check h3{font-size:18px;margin-bottom:10px;color:#3D101C}\n.check ol,.check ul{margin-left:1.2em;font-size:15px}\n.check li{margin:6px 0}\n.clients{display:flex;flex-direction:column;gap:14px}\n.stub{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:14px 16px;border:2px dashed #6B1C31;background:#FFF8EE}\n.stub strong{letter-spacing:.12em}\n.stub span{font-size:14px;color:#5A3A42}\n.faq-group{margin:22px 0 8px}\n.faq-group h3{font-size:16px;letter-spacing:.2em;color:#6B1C31;border-bottom:2px solid #6B1C31;display:inline-block;padding-bottom:4px;margin-bottom:14px}\narticle{border:2px dashed #C4A4AB;background:#FFF8EE;padding:14px 16px;margin-bottom:10px}\narticle h4{font-size:16px;margin-bottom:6px}\narticle p{font-size:15px;color:#3D101C}\n.foot{margin-top:48px;padding-top:20px;border-top:2px dashed #6B1C31;font-size:13px;color:#5A3A42}\n.foot p{margin:8px 0}\n@media(max-width:720px){\n.hero{min-height:auto;padding-top:24px}\nh1{font-size:48px}\n.rail{margin-left:6px;padding-left:22px}\n.dot{left:-31px}\n.s1,.s2,.s3{margin-left:0;max-width:none}\n.ticket-head{flex-direction:column}\n.price{text-align:left}\n.price b{font-size:24px}\n}\n</style><main>\n<section class=\"hero\" id=\"top\">\n<p class=\"kicker\">开通时间线 · 先读后选</p>\n<h1>云朵</h1>\n<p class=\"lead\">这份页面按清单写。不讲空话，不报没有依据的速度数字。你要做的事按时间顺序排好：核对档位、记下额度、自行安装客户端、再用账户里的配置开工。</p>\n<p class=\"jumps\">\n<a href=\"#plans\">到套餐对照</a>\n<a href=\"#guide\">到使用步骤</a>\n<a href=\"#clients\">到客户端说明</a>\n<a href=\"#faq\">到分组问答</a>\n</p>\n<div class=\"rail\">\n<div class=\"step\">\n<span class=\"dot\"></span>\n<span class=\"num\">步骤 01</span>\n<h2>先看完档位再决定付不付</h2>\n<p>基础版、旗舰版、团队版三档并列在本页。价格、年付价、流量与设备数都写在票据里。没写的内容，本页也不另作承诺。</p>\n</div>\n<div class=\"step\">\n<span class=\"dot\"></span>\n<span class=\"num\">步骤 02</span>\n<h2>用两列数字打勾：设备台数、每月流量</h2>\n<p>同时在线要几台，就对几台。每月大概用多少，就对哪一档的额度。峰值偶尔超一点，长期超额度，应改档而不是硬撑。</p>\n</div>\n<div class=\"step\">\n<span class=\"dot\"></span>\n<span class=\"num\">步骤 03</span>\n<h2>年付只在你确定会用满十二个月时勾</h2>\n<p>年付数字写在各档右侧。少付的那一个月，是给你自己算的，不是额外赠送项目。用不满一年，按月付更清楚。</p>\n</div>\n<div class=\"step\">\n<span class=\"dot\"></span>\n<span class=\"num\">步骤 04</span>\n<h2>客户端自己装，本页不放安装包</h2>\n<p>系统商店或你账户说明里写的来源，才是安装入口。来路不明的文件不要用。下载地址未核验的，链接一律留空。</p>\n</div>\n<div class=\"step\">\n<span class=\"dot\"></span>\n<span class=\"num\">步骤 05</span>\n<h2>先一台设备试通，再加第二台</h2>\n<p>配置只从账户页复制。流量计数有跳动，再装其余设备。工单通道以套餐写明的为准。</p>\n</div>\n</div>\n</section>\n<section class=\"block\" id=\"plans\">\n<h2>套餐对照：三档往右递进</h2>\n<p class=\"hint\">阅读顺序从上到下、从左到右。每一档像一张票据。勾选前先对设备数，再对流量，最后看年付是否划算。</p>\n<div class=\"stairs\">\n<article class=\"ticket s1\">\n<div class=\"ticket-head\">\n<div>\n<p class=\"sn\">票号 YD-A-015 · 存根留底</p>\n<h3>基础版</h3>\n</div>\n<div class=\"price\">\n<b>¥15/月</b>\n<span>按年付仅需 ¥150/年</span>\n</div>\n</div>\n<div class=\"ticket-body\">\n<p>适合设备少、用量可估计的个人账户。</p>\n<ul>\n<li>每月计入 100GB 流量额度</li>\n<li>同时在线不超过 3 台设备</li>\n<li>含基础流媒体访问项（以当时可用范围为准）</li>\n<li>使用普通线路集合，不含加价线路权限</li>\n</ul>\n</div>\n</article>\n<article class=\"ticket s2\">\n<div class=\"ticket-head\">\n<div>\n<p class=\"sn\">票号 YD-B-035 · 本页对照档</p>\n<h3>旗舰版</h3>\n</div>\n<div class=\"price\">\n<p class=\"mark on\">对照推荐</p>\n<b>¥35/月</b>\n<span>按年付仅需 ¥350/年</span>\n</div>\n</div>\n<div class=\"ticket-body\">\n<p>设备略多、流量明显高于 100GB、需要工单优先排队时看这一档。</p>\n<ul>\n<li>每月计入 300GB 流量额度</li>\n<li>同时在线不超过 5 台设备</li>\n<li>流媒体访问项覆盖面宽于基础版</li>\n<li>含游戏向线路优化说明，不报具体时延</li>\n<li>工单进入优先队列</li>\n</ul>\n</div>\n</article>\n<article class=\"ticket s3\">\n<div class=\"ticket-head\">\n<div>\n<p class=\"sn\">票号 YD-C-085 · 多人共用</p>\n<h3>团队版</h3>\n</div>\n<div class=\"price\">\n<b>¥85/月</b>\n<span>按年付仅需 ¥850/年</span>\n</div>\n</div>\n<div class=\"ticket-body\">\n<p>人多、设备多、需要把路由需求单独提出时，用这一档。</p>\n<ul>\n<li>每月计入 1000GB 流量额度</li>\n<li>同时在线不超过 20 台设备</li>\n<li>含高带宽线路权限</li>\n<li>可提交定制路由需求，是否受理以账户回复为准</li>\n<li>由客户经理对接，不经过公共排队</li>\n</ul>\n</div>\n</article>\n</div>\n</section>\n<section class=\"block\" id=\"guide\">\n<h2>使用说明：按清单勾，不要跳步</h2>\n<p class=\"hint\">下面三组是开工顺序。前一组没勾完，不要进入后一组。</p>\n<div class=\"check\">\n<h3>开通前</h3>\n<ol>\n<li>打开<a href=\"#plans\">套餐对照</a>，把三档价格和年付价抄到纸上或备忘录。</li>\n<li>数清同一时段要在线的设备：手机、电脑、平板分开算。</li>\n<li>按最近一个月的实际用量估流量。估不准就按「宁可选大一档」处理。</li>\n<li>确认你能接受「本页不提供安装包、不提供未核验下载链接」。</li>\n</ol>\n</div>\n<div class=\"check\">\n<h3>开通时</h3>\n<ol>\n<li>选定档位后，只保留账户页显示的用户名、到期日、配置地址。</li>\n<li>配置地址不要转发到公开聊天。丢失就按账户说明重置，本页不代重置。</li>\n<li>年付、月付在付款页自行选择。本页价格仅作对照，不生成订单。</li>\n</ol>\n</div>\n<div class=\"check\">\n<h3>开通后</h3>\n<ol>\n<li>先装一台设备，导入配置，看流量计数是否变化。</li>\n<li>计数正常，再装第二台，直到达到该档设备上限。</li>\n<li>超过上限的设备请先退出，不要反复重试占用名额。</li>\n<li>用量接近额度时改档或停用大流量应用。本页不写额度外补偿。</li>\n<li>需要协助时，走该档写明的工单或客户经理通道。</li>\n</ol>\n</div>\n<p><a href=\"#clients\">下一步：看客户端说明</a> · <a href=\"#faq\">或先读问答</a></p>\n</section>\n<section class=\"block\" id=\"clients\">\n<h2>客户端：自行获取，本页不托管文件</h2>\n<p class=\"hint\">没有已核验的下载地址，故不填写链接。系统能否安装，以你设备实际结果为准，本页不做兼容性清单。</p>\n<div class=\"clients\">\n<div class=\"stub\">\n<strong>Windows 桌面</strong>\n<span>到系统渠道或账户说明中的来源获取。本站不提供安装包。</span>\n<a href=\"#\">下载地址未提供</a>\n</div>\n<div class=\"stub\">\n<strong>macOS 桌面</strong>\n<span>优先用系统自带的软件来源。版本号以来源页为准。</span>\n<a href=\"#\">下载地址未提供</a>\n</div>\n<div class=\"stub\">\n<strong>Android</strong>\n<span>以设备可访问的应用商店结果为准。旁路安装包不要用。</span>\n<a href=\"#\">下载地址未提供</a>\n</div>\n<div class=\"stub\">\n<strong>iOS</strong>\n<span>仅在系统商店内查找。商店无结果时，等待账户说明更新，不另找镜像。</span>\n<a href=\"#\">下载地址未提供</a>\n</div>\n</div>\n<p>导入时只粘贴账户页给出的配置。客户端界面名称因软件而异，本页不指定某一款必须使用。</p>\n</section>\n<section class=\"block\" id=\"faq\">\n<h2>常见问题（按主题分组）</h2>\n<p class=\"hint\">先定位主题，再读该组问答。没有写进答案的事项，视为本页未说明。</p>\n<div class=\"faq-group\">\n<h3>主题 · 选档与费用</h3>\n<article>\n<h4>月付和年付怎么勾？</h4>\n<p>先确定你会不会连续用满十二个月。会，再看各档年付价：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。不会，就按月付：¥15、¥35、¥85。年付不是折扣活动文案，是把十二个月一次性付清后的对照价。</p>\n</article>\n<article>\n<h4>三档分别对谁？</h4>\n<p>按两列打勾即可。3 台以内、每月大约 100GB：基础版。5 台以内、每月大约 300GB、需要工单优先：旗舰版。最多 20 台、每月大约 1000GB、要提定制路由：团队版。两列对不上时，以设备数和流量里更高的那一列升档。</p>\n</article>\n<article>\n<h4>能不能先用基础版再升？</h4>\n<p>可以按账户实际规则改档。本页只列出三档对照，不描述改档是否补差价、是否立即生效。改档前把当前流量余额记下来，避免口头约定。</p>\n</article>\n</div>\n<div class=\"faq-group\">\n<h3>主题 · 安装与配置</h3>\n<article>\n<h4>为什么这里没有下载按钮？</h4>\n<p>没有已确认的官方包地址，就不放链接，避免指到错误文件。请用系统商店或账户说明里的来源。<a href=\"#clients\">客户端一节</a>四条都指向同一原则：地址未核验则留空。</p>\n</article>\n<article>\n<h4>配置填错了怎么办？</h4>\n<p>删掉错误条目，重新从账户页复制。不要把别人转发的订阅贴进来。一台设备试通后再铺到其他设备，减少排查面。</p>\n</article>\n<article>\n<h4>必须用指定软件吗？</h4>\n<p>本页不指定唯一客户端名称。能导入你账户配置、且来源可核对的即可。软件界面差异不在本页解答范围。</p>\n</article>\n</div>\n<div class=\"faq-group\">\n<h3>主题 · 额度、设备与协助</h3>\n<article>\n<h4>流量怎么计数？</h4>\n<p>以账户实际计数为准。本页只写各档额度：100GB、300GB、1000GB。不提供日志查询入口，也不承诺计数误差补偿。</p>\n</article>\n<article>\n<h4>第四台设备插上去会怎样（基础版）？</h4>\n<p>基础版上限是 3 台同时在线。超出的设备应先退出。反复抢占名额会让你自己难以判断哪台占用了名额。旗舰版上限 5 台，团队版上限 20 台，同一原则。</p>\n</article>\n<article>\n<h4>工单找谁？</h4>\n<p>基础版走普通通道。旗舰版走优先队列。团队版对接客户经理。本页不提供响应时限数字，也不写退款条款。没写的，就当本页未承诺。</p>\n</article>\n</div>\n<p><a href=\"#top\">回到时间线开头</a> · <a href=\"#plans\">回到套餐</a> · <a href=\"#guide\">回到使用步骤</a></p>\n</section>\n<div class=\"foot\">\n<p>云朵 · 本页仅对照档位、步骤与问答。未列出的身份、节点数量、测速、评价、兼容清单、日志政策与退款，均不在说明范围内。</p>\n<p>跳转：<a href=\"#plans\">套餐</a> · <a href=\"#guide\">步骤</a> · <a href=\"#clients\">客户端</a> · <a href=\"#faq\">问答</a></p>\n</div>\n</main>",
+          "hash": "56d6b1b96e04eefd59920fc20cad6f95534e04e47171c4107fca04b894a4087f",
+          "seo": {
+            "title": "云朵｜按清单核对档位、流量与设备",
+            "keywords": "云朵,流量套餐,基础版,旗舰版,团队版,客户端,使用清单,常见问题",
+            "description": "云朵把选档、装端、核对流量写成可勾选的清单。先数设备、估每月额度，再对照基础版、旗舰版或团队版的价格与年付说明。"
+          },
+          "provider": "grok",
+          "model": "grok-4-6",
+          "design": {
+            "no": "5837",
+            "hero": "6 纵向时间线引入",
+            "palette": "8 酒红配象牙白",
+            "nav": "6 无导航，用区块内的跳转链接",
+            "card": "6 虚线框票据风格",
+            "plans_view": "3 阶梯式递进排列",
+            "faq_view": "3 按主题分组",
+            "tone": "6 清单式务实口吻",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "jliaoy.cn",
+    "host": "p-b0476a5a6d.jliaoy.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "34577d6ce0299bc040f4b83753131507c96649b2c5d6f54a9bc72392d9b9e4fa",
+    "sitemap.xml": "fa4a2b20a5927bc16ec146b71ac4a2f5d55bb829bb6d16bc652a074faca1d60a",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "2d09293669dda973fa0a640540d6cb053efed3803095e4ccbb4c049a3a2ea917",
+    "robots.txt": "c8a1e4805b27eac93a2e54241e67fb49869dcce08cdde80729c53a23a022c286",
+    "e786715454b3d9f4855794fafe24e7c9.txt": "c1a97633cc2d4e32ae481b7830eede06511e40a9bbc039eafe588e702cff7045"
+  },
+  "revision": "f38193acee3a24aa802772502faf035a346045ce4e44cee02c766d3ce862deda"
+}
